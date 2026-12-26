@@ -1,0 +1,9 @@
+✔ [2052/2053] Built Models.AIClimateFoodSecurity (59s)
+Build completed successfully (2053 jobs).
+
+[model-check] module: Models.AIClimateFoodSecurity
+[model-check] source_sha256: 3800d29c7bd681be4f056d606db01f875b3364a00ef2b1f8956b82cbaee4894d
+[model-check] errors: 0
+[model-check] sorry: 0
+[model-check] axioms: checked
+[model-check] PASSED

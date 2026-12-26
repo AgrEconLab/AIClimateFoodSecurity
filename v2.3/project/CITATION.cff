@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite it and the accompanying paper."
+title: "The Tail Trade-Off: Climate-Smart Technology, Catastrophic Risk, and Smallholder Food Security"
+url: "https://example.org/withheld"
+authors:
+  - name: "EconLean contributors"
+date-released: "2026-10-31"
+version: "0.8.0"
+abstract: >-
+  A tail-shape theory of climate-smart technology adoption under a subsistence
+  threshold, with a reference-pricing insurance complement and a calibrated
+  East African maize illustration. The artifact contains the Lean 4
+  finite-state decomposition, the tail-risk simulation scenario and results,
+  and the paper workspace.
+keywords:
+  - climate-smart technology
+  - climate risk
+  - food security
+  - subsistence income risk
+  - catastrophic insurance
+  - premium accounting
+  - credit
+  - Lean 4
+  - formal verification
+  - QuantEcon
+  - policy simulation
+license: "Apache-2.0"

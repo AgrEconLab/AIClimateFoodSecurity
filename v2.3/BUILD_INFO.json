@@ -1,0 +1,10 @@
+{
+  "slug": "AIClimateFoodSecurity",
+  "generated_at": "2026-11-26T12:09:30+00:00",
+  "git_commit": "withheld for anonymous review",
+  "git_dirty": null,
+  "model_check_log": "logs/model-check-AIClimateFoodSecurity-20261101-122826.log",
+  "axioms_log": "logs/axioms-AIClimateFoodSecurity-20261101-122831.log",
+  "lean_sha256": "3800d29c7bd681be4f056d606db01f875b3364a00ef2b1f8956b82cbaee4894d",
+  "artifact_profile": "review"
+}

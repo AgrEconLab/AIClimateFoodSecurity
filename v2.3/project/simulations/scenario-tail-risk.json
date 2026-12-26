@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "slug": "AIClimateFoodSecurity",
+  "title": "Catastrophic insurance and the adoption of a tail-stretching technology",
+  "recipe": "aiclimate_tail_risk",
+  "seed": 20261031,
+  "label": "numerical-illustration",
+  "model_path": "projects/AIClimateFoodSecurity/Models/AIClimateFoodSecurity.lean",
+  "spec_path": "docs/specs/AIClimateFoodSecurity.md",
+  "notes": "v2.3 calibration: the insurer prices the reference no-adoption tail loss L(0), adoption is not contractible, and the farmer chooses adoption and coverage jointly. The credit accounting is state-contingent: the principal finances an outlay already deducted from income, so only interest is charged in non-default states; the guarantee covers the un-recovered principal in the default state. The frequency margin is reported under income, wealth, and gross premium conventions. Results are numerical illustrations, not estimates or Lean proofs.",
+  "provenance": {
+    "mu0": {
+      "source": "literature",
+      "note": "Smallholder maize mean yield 2.0 t/ha; FAOSTAT/LSMS-ISA range 1.5-2.5.",
+      "data": "refs.bib#fao2024faostat"
+    },
+    "m": {
+      "source": "literature",
+      "note": "Digital-advisory meta-analysis +6% mean yield (2-9% CI); the bundle includes intensification, so the sensitivity range is 2.5-10% and the baseline is 5% (0.10 t/ha).",
+      "data": "refs.bib#beach2025meta"
+    },
+    "sigma0": {
+      "source": "literature",
+      "note": "Drought-loss coefficient 0.6 t/ha (30% of the good-state mean); range 0.4-0.8. Fisher et al. report 10-25% losses in occasional drought and up to 50% in frequent drought; 30% is a scenario value, not an estimate.",
+      "data": "refs.bib#fisher2015drought"
+    },
+    "s": {
+      "source": "assumption",
+      "note": "Capped moderate-risk-reduction slope; 0.30 means a 0.15 t/ha loss reduction at the 0.5 damage threshold and full adoption.",
+      "data": ""
+    },
+    "t": {
+      "source": "assumption",
+      "note": "Tail-amplification slope; baseline 0.80, range 0-1.0. The package effect is reported; the technology-alone effect is zero at this calibration.",
+      "data": ""
+    },
+    "kappa": {
+      "source": "assumption",
+      "note": "Tail threshold 0.80; the moderate component lies mostly below it and the catastrophic atom lies above it.",
+      "data": ""
+    },
+    "c": {
+      "source": "assumption",
+      "note": "Full-adoption cost 0.20 t/ha = USD 50/ha at USD 250/t; range USD 25-100/ha.",
+      "data": ""
+    },
+    "price": {
+      "source": "assumption",
+      "note": "Maize price USD 250/t; conversion assumption for all USD-denominated results.",
+      "data": ""
+    },
+    "Nbar": {
+      "source": "assumption",
+      "note": "Subsistence line 1.7 t/ha (85% of the good-state mean); range 1.4-2.0.",
+      "data": ""
+    },
+    "lam": {
+      "source": "assumption",
+      "note": "Below-target criterion (Fishburn 1977); the weight value 2 and range 1-5 are assumptions.",
+      "data": "refs.bib#fishburn1977mean"
+    },
+    "p_cat": {
+      "source": "assumption",
+      "note": "Catastrophic-state probability 0.08; sensitivity range 0.04-0.12.",
+      "data": ""
+    },
+    "g_cat": {
+      "source": "assumption",
+      "note": "Catastrophic damage index 2.2; sensitivity range 1.8-2.2.",
+      "data": ""
+    },
+    "moderate_shape": {
+      "source": "assumption",
+      "note": "Gamma(2, 0.15) moderate-damage component; shape 2.0 is a scenario assumption.",
+      "data": ""
+    },
+    "moderate_scale": {
+      "source": "assumption",
+      "note": "Gamma(2, 0.15) moderate-damage component; scale 0.15 is a scenario assumption.",
+      "data": ""
+    },
+    "n_moderate": {
+      "source": "assumption",
+      "note": "Forty-state quantile grid for the moderate component; numerical resolution, not an estimate.",
+      "data": ""
+    },
+    "rho": {
+      "source": "assumption",
+      "note": "Premium loading 0.20; range 0-0.5.",
+      "data": ""
+    },
+    "W_types": {
+      "source": "assumption",
+      "note": "Stylized liquid-wealth types 0.005, 0.02, and 0.30 t/ha, informed by LSMS-ISA asset and credit evidence; not estimated quantiles.",
+      "data": "refs.bib#worldbank2024lsms"
+    },
+    "shares": {
+      "source": "assumption",
+      "note": "Wealth-type shares 0.5, 0.3, and 0.2; assumption used for aggregation.",
+      "data": ""
+    },
+    "credit_line": {
+      "source": "assumption",
+      "note": "Maximum credit line 0.30 t/ha; the farmer pays a private interest cost.",
+      "data": ""
+    },
+    "r_credit": {
+      "source": "assumption",
+      "note": "Credit interest rate 0.20; a private cost, not a fiscal cost.",
+      "data": ""
+    },
+    "premium_subsidy": {
+      "source": "assumption",
+      "note": "Policy counterfactual: 50% premium subsidy.",
+      "data": ""
+    },
+    "cost_subsidy": {
+      "source": "assumption",
+      "note": "Policy counterfactual: 25% adoption-cost subsidy.",
+      "data": ""
+    },
+    "pricing": {
+      "source": "assumption",
+      "note": "The insurer cannot observe adoption and prices the reference no-adoption tail loss L(0); the induced-tail deficit is reported.",
+      "data": ""
+    },
+    "trigger": {
+      "source": "assumption",
+      "note": "Insurance trigger 0.8, equal to the moderate-risk cap kappa in the baseline; the trigger sensitivity lowers it to 0.5-0.7 to test the t-gradient.",
+      "data": ""
+    },
+    "basis_risk": {
+      "source": "assumption",
+      "note": "Basis-risk weight 0.0 in the baseline (own-loss payout); the basis-risk grid moves from own loss (0) to the reference/index payout (1).",
+      "data": ""
+    },
+    "credit_default_prob": {
+      "source": "assumption",
+      "note": "Expected default probability on the credit line, set to the catastrophic-state probability; the guarantee cost uses the actual default-state mass of the credit_default_states mask.",
+      "data": ""
+    },
+    "credit_recovery": {
+      "source": "assumption",
+      "note": "Recovery rate on defaulted credit, 0.5.",
+      "data": ""
+    },
+    "credit_guarantee_share": {
+      "source": "assumption",
+      "note": "Public guarantee share of the expected default loss, 1.0.",
+      "data": ""
+    },
+    "credit_default_states": {
+      "source": "assumption",
+      "note": "Contractual default in the catastrophic atom; the sensitivity also reports default in all tail states and no default.",
+      "data": ""
+    },
+    "credit_repayment": {
+      "source": "assumption",
+      "note": "State-contingent repayment: interest in non-default states, no interest or principal in the default state, forgiven principal net of recovery credited to the farmer.",
+      "data": ""
+    }
+  },
+  "inputs": {
+    "distribution": {
+      "n_moderate": 40,
+      "moderate_shape": 2.0,
+      "moderate_scale": 0.15,
+      "p_cat": 0.08,
+      "g_cat": 2.2
+    },
+    "technology": {
+      "mu0": 2.0,
+      "m": 0.1,
+      "sigma0": 0.6,
+      "s": 0.3,
+      "t": 0.8,
+      "kappa": 0.8,
+      "c": 0.2,
+      "price": 250.0
+    },
+    "preferences": {
+      "Nbar": 1.7,
+      "lam": 2.0
+    },
+    "insurance": {
+      "rho": 0.2,
+      "pricing": "reference",
+      "trigger": 0.8,
+      "basis_risk": 0.0
+    },
+    "liquidity": {
+      "W_types": [
+        0.005,
+        0.02,
+        0.3
+      ],
+      "shares": [
+        0.5,
+        0.3,
+        0.2
+      ],
+      "credit_line": 0.3,
+      "r_credit": 0.2,
+      "credit_default_prob": 0.08,
+      "credit_recovery": 0.5,
+      "credit_guarantee_share": 1.0,
+      "credit_default_states": "catastrophic",
+      "credit_repayment": "state_contingent"
+    },
+    "grids": {
+      "a_points": 801,
+      "iota_points": 101,
+      "t_grid": [
+        0.0,
+        0.2,
+        0.4,
+        0.6,
+        0.8,
+        1.0
+      ],
+      "Nbar_grid": [
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ],
+      "trigger_grid": [
+        0.5,
+        0.6,
+        0.7,
+        0.8
+      ]
+    },
+    "policy": {
+      "premium_subsidy": 0.5,
+      "cost_subsidy": 0.25,
+      "policy_W": 0.01
+    }
+  },
+  "outputs": [
+    "states",
+    "baseline",
+    "tail_shape",
+    "divergence",
+    "liquidity",
+    "policy",
+    "sensitivity",
+    "threshold",
+    "validation",
+    "diagnostics",
+    "sensitivity_tail",
+    "sensitivity_rho",
+    "package_threshold",
+    "sensitivity_package",
+    "contract",
+    "credit_accounting",
+    "premium_convention",
+    "shares_sensitivity",
+    "credit_parameter_sensitivity",
+    "trigger_sensitivity",
+    "subsidy_grid",
+    "basis_risk_grid"
+  ]
+}

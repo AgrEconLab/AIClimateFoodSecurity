@@ -1,0 +1,15 @@
+'AIClimateFoodSecurity.TailRisk.yield_eq_add_phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIClimateFoodSecurity.TailRisk.yield_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIClimateFoodSecurity.TailRisk.yield_zero_strictAnti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIClimateFoodSecurity.TailRisk.yield_at_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIClimateFoodSecurity.TailRisk.yield_gain_below_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIClimateFoodSecurity.TailRisk.yield_loss_above_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIClimateFoodSecurity.TailRisk.prob_shortfall_eq_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIClimateFoodSecurity.TailRisk.prob_shortfall_distribution_effect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AIClimateFoodSecurity.TailRisk.prob_shortfall_distribution_effect_below' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AIClimateFoodSecurity.TailRisk.prob_shortfall_cost_effect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIClimateFoodSecurity.TailRisk.prob_shortfall_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
