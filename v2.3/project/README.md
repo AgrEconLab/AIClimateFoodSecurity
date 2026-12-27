@@ -46,27 +46,13 @@ or the economic interpretation. The insurance cross-partial, the credit
 accounting, and the policy comparison are paper-level results checked
 symbolically and numerically; they are not Lean theorems.
 
-## Build and verify
-
-Place `projects/AIClimateFoodSecurity/` in an EconLean workspace with the
-pinned `mathlib4-master/` checkout next to `projects/`, then:
-
-```bash
-cd projects/AIClimateFoodSecurity
-source env.sh
-lake build
-./verify.sh
-```
-
-The project has a seeded manifest and links the workspace Mathlib package
-cache, so it builds offline. Do not run `lake update` while `.lake/packages`
-is linked.
+The recorded verification and axiom logs are in `verification/`. The Lake
+build configuration is not included in this minimal review package; a rebuild
+requires the pinned EconLean workspace Mathlib checkout.
 
 ## Layout
 
 - `Models/AIClimateFoodSecurity.lean` — the tail-risk model and lemmas.
-- `Models.lean` — aggregator.
+- `DECLARATIONS.md` — the Lean declaration inventory.
 - `verification/` — model-check and axiom logs.
-- `simulations/` — scenario, recorded results, QuantEcon recipe, and figure
-  generator.
-- `CITATION.cff` — citation metadata.
+- `simulations/` — scenario, recorded results, and QuantEcon recipe.
