@@ -12,11 +12,13 @@ This repository hosts the minimal review package for the paper's formal and
 numerical claims. It contains only the files needed to inspect the Lean
 statements and the calibrated results; the manuscript body, the submission
 package, Supplementary Appendices A–C (shipped separately with the submission),
-the Lake build configuration, PDF companions, panel reports, and revision plans
-are excluded. Start at `v2.3/README.md`.
+the Lake build configuration, other PDF companions, panel reports, and revision
+plans are excluded. Start at `v2.3/README.md` (a PDF version is
+`v2.3/README.pdf`).
 
 Contents:
 
+- `v2.3/README.md` and `v2.3/README.pdf` — package overview.
 - `v2.3/project/Models/AIClimateFoodSecurity.lean` — the v2.3 Lean finite-state
   tail-risk model.
 - `v2.3/project/DECLARATIONS.md` — the Lean declaration inventory.
@@ -57,7 +59,7 @@ reproducibility.
 - The numerical illustration is an ex-ante calibrated policy scenario, not a
   structural estimate; see the manuscript and its Supplementary Appendix C.
 
-## Citation and license
+## License
 
 The code is released under the Apache License 2.0; see `LICENSE`.
 

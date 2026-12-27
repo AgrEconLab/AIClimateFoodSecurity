@@ -12,11 +12,12 @@ This is the minimal review package for the paper's formal and numerical
 claims. It contains only the files needed to inspect the Lean statements and
 the calibrated results; the manuscript body, the submission package,
 Supplementary Appendices A–C (shipped separately with the submission), the Lake
-build configuration, PDF companions, panel reports, and revision plans are
-excluded.
+build configuration, other PDF companions, panel reports, and revision plans
+are excluded. `README.pdf` is a PDF version of this file.
 
 ## Contents
 
+- `README.pdf` — PDF version of this README.
 - `project/Models/AIClimateFoodSecurity.lean` — the v2.3 Lean finite-state
   tail-risk model.
 - `project/DECLARATIONS.md` — the Lean declaration inventory.
