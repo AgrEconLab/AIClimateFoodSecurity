@@ -34,8 +34,7 @@ Contents:
 - `v2.3/requirements.txt`, `v2.3/BUILD_INFO.json`, `v2.3/MANIFEST.sha256` —
   environment and package metadata.
 
-Tag/release: `v2.3` (2026-12-26). The repository is private during review and
-will be made public upon acceptance.
+Tag/release: `v2.3` (2026-12-26).
 
 To check file integrity:
 
