@@ -11,9 +11,8 @@ Supplementary material for the manuscript:
 This is the minimal reproduction package for the paper's formal and numerical
 claims. It contains only the files needed to inspect, rebuild, or rerun the
 core results; the manuscript body, the submission package, Supplementary
-Appendices A–C (shipped separately with the submission), the frozen v1
-methodology artifact (available in the public repository), panel reports, and
-revision plans are excluded.
+Appendices A–C (shipped separately with the submission), earlier v1 artifacts,
+panel reports, and revision plans are excluded.
 
 ## What is included
 

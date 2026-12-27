@@ -1,6 +1,6 @@
-# AIClimateFoodSecurity — replication package and Lean formalization
+# AIClimateFoodSecurity — replication package
 
-This repository hosts the replication materials for the manuscript:
+Replication package for the manuscript:
 
 > **The Tail Trade-Off: Climate-Smart Technology, Catastrophic Risk, and
 > Smallholder Food Security**
@@ -8,13 +8,12 @@ This repository hosts the replication materials for the manuscript:
 > Taotao Tu, College of Economics and Management and Laboratory for Intelligent
 > Food Security Governance, Huazhong Agricultural University.
 
-## Current release: `v2.3/` (2026-12-26)
-
-`v2.3/` is the minimal replication package for the current manuscript. It
-contains only the files needed to inspect, rebuild, or rerun the core formal
-and numerical results; the manuscript body, the submission package,
-Supplementary Appendices A–C (shipped separately with the submission), panel
-reports, and revision plans are excluded. Start at `v2.3/README.md`.
+This repository hosts the minimal replication package for the paper's formal
+and numerical claims. It contains only the files needed to inspect, rebuild,
+or rerun the core results; the manuscript body, the submission package,
+Supplementary Appendices A–C (shipped separately with the submission), the
+earlier v1 artifacts, panel reports, and revision plans are excluded. Start at
+`v2.3/README.md`.
 
 What is included:
 
@@ -37,9 +36,10 @@ What is included:
   environment and package metadata.
 - `v2.3/README.pdf` and PDF companions for every Markdown document.
 
-`v2.3/` is the anonymised review copy of the replication package (author
-details are in this root README and in `v2.3/project/CITATION.cff`). To check
-file integrity:
+Tag/release: `v2.3` (2026-12-26). The repository is private during
+review and will be made public upon acceptance.
+
+To check file integrity:
 
 ```bash
 cd v2.3
@@ -54,28 +54,16 @@ checked symbolically and numerically. The Lean build depends on the pinned
 EconLean workspace Mathlib path, so an external reader cannot rebuild it from
 this repository alone without that checkout.
 
-## Frozen v1 formalization (`projects/` and root files)
-
-The top-level `projects/` directory, `MATHLIB-PIN.md`, and the original root
-files are the frozen v1 Lean formalization from the earlier case-study
-manuscript *What Formalization and Internal Review Changed: A Case Study in
-Subsistence-Risk Adoption*. They are kept for provenance and are not imported
-by the v2.3 model. The previous root README is preserved as
-[`FROZEN-V1.md`](FROZEN-V1.md).
-
 ## Scope and limitations
 
-- The repository is public and has no DOI.
+- The repository has no DOI.
 - The numerical illustration is an ex-ante calibrated policy scenario, not a
   structural estimate; see the manuscript and its Supplementary Appendix C.
-- The frozen v1 formalization documents the earlier methodology case study and
-  does not represent the current manuscript.
 
 ## Citation and license
 
-Citation metadata: `v2.3/project/CITATION.cff` (current release) and
-`projects/AIClimateFoodSecurity/CITATION.cff` (frozen v1). The code is released
-under the Apache License 2.0; see [`LICENSE`](LICENSE).
+Citation metadata: `v2.3/project/CITATION.cff`. The code is released under the
+Apache License 2.0; see `LICENSE`.
 
 ## Contact
 
